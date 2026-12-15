@@ -32,7 +32,7 @@ Ejercicio	Descripción	Conceptos aplicados
 3	Registro de Jugador en Memoria	Estructuras y agrupación de datos
 4	Control de Inventario con Arreglos	Vectores y recorridos
 Cada ejercicio requiere la elaboración de un diagrama de flujo y una prueba de escritorio que permita comprobar el comportamiento del algoritmo.
-****
+...
 5. Estructura del repositorio
 algoritmica/
 │
@@ -48,7 +48,7 @@ algoritmica/
 │
 └── capturas/
     └── matriz_ejecucion.png
-   ****
+   ...
 Descripción de directorios
 docs/: contiene el informe en formato APA 7 y las fotografías o escaneos de las resoluciones realizadas en carpeta.
 src/: contiene el código fuente de referencia desarrollado en C++.
