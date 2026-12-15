@@ -32,7 +32,7 @@ Ejercicio	Descripción	Conceptos aplicados
 3	Registro de Jugador en Memoria	Estructuras y agrupación de datos
 4	Control de Inventario con Arreglos	Vectores y recorridos
 Cada ejercicio requiere la elaboración de un diagrama de flujo y una prueba de escritorio que permita comprobar el comportamiento del algoritmo.
-
+****
 5. Estructura del repositorio
 algoritmica/
 │
@@ -48,6 +48,7 @@ algoritmica/
 │
 └── capturas/
     └── matriz_ejecucion.png
+   ****
 Descripción de directorios
 docs/: contiene el informe en formato APA 7 y las fotografías o escaneos de las resoluciones realizadas en carpeta.
 src/: contiene el código fuente de referencia desarrollado en C++.
@@ -55,13 +56,13 @@ capturas/: almacena las capturas de pantalla que evidencian la ejecución del pr
 .gitignore: establece los archivos y directorios que no deben incluirse en el repositorio.
 LICENSE: contiene la licencia MIT escolar.
 README.md: presenta la documentación general del proyecto.
-6. Tecnologías y herramientas
+7. Tecnologías y herramientas
 Lenguaje de programación: C++.
 Control de versiones: Git.
 Plataformas de repositorios: GitHub y GitLab.
 Documentación: Markdown y PDF con formato APA 7.
 Entorno de desarrollo: Visual Studio Code.
-7. Compilación y ejecución
+8. Compilación y ejecución
 Desde la raíz del repositorio:
 
 g++ src/main.cpp -o main.out
